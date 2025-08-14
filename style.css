@@ -1,0 +1,108 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f1;
+  color: #2e2e2e;
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-image: url('assets/fondo-verde.png');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+}
+
+.btn {
+  background-color: #D4AF37;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.producto {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+
+.producto img {
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.descripcion {
+  max-width: 400px;
+}
+
+.descripcion h2 {
+  color: #2e7d32;
+}
+
+.precio {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #388e3c;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+  padding: 0.8rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-whatsapp:hover {
+  background-color: #D4AF37;
+  color: #fff;
+}
+
+.btn-whatsapp img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f0f4f1;
+  font-size: 0.9rem;
+}
+
+/* Animaciones */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
